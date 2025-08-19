@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Podsgika - Sua Nova Forma de Parar de Fumar</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-color: #f7f7f7;
+            color: #444;
+        }
+        header {
+            background-color: #3c3c3c;
+            color: white;
+            padding: 20px 0;
+        }
+        .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+        }
+        .btn-primary:hover {
+            background-color: #0056b3;
+            border-color: #004085;
+        }
+        .section-title {
+            color: #4c4c4c;
+        }
+        .footer {
+            background-color: #3c3c3c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .acessibilidade {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        .acessibilidade-options {
+            display: none;
+            position: fixed;
+            bottom: 60px;
+            right: 20px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            padding: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .acessibilidade-options button {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container d-flex justify-content-between align-items-center">
+            <h1 class="fw-bold">Podsgika</h1>
+            <nav>
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <button class="acessibilidade" onclick="toggleAcessibilidade()">Acessibilidade</button>
+    <div id="acessibilidade-options" class="acessibilidade-options">
+        <button id="aumentar-fonte" class="btn btn-primary">A+</button>
+        <button id="diminuir-fonte" class="btn btn-primary">A-</button>
+        <button id="alternar-contraste" class="btn btn-primary">Contraste</button>
+    </div>
+
+    <main class="container my-5">
+
+        <section id="inicio" class="my-5 text-center">
+            <h2 class="section-title">Bem-vindo ao Podsgika</h2>
+            <p class="lead">A Podsgika é sua nova forma de parar de fumar. Nós oferecemos pods e cigarros eletrônicos como alternativa para fumantes, com o objetivo de promover uma transição mais saudável e tranquila.</p>
+            <div>
+                <img src="lung-pod-image.jpg" alt="Pulmão saudável vs. pulmão de fumante" class="img-fluid mb-4" width="100%">
+                <img src="e-cigarettes.jpg" alt="Cigarros eletrônicos" class="img-fluid" width="100%">
+            </div>
+            <a href="#contato" class="btn btn-primary btn-lg">Entre em contato</a>
+        </section>
+
+        <section id="sobre" class="my-5">
+            <h2 class="section-title text-center">O que são Pods?</h2>
+            <p>Os pods são dispositivos modernos que oferecem uma forma mais eficiente e menos prejudicial de parar de fumar. Ao usar líquidos com menor concentração de nicotina, os fumantes podem gradualmente reduzir seu consumo, sem os danos causados pela queima de tabaco.</p>
+            <p>A Podsgika é especializada em ajudar pessoas que buscam parar de fumar de maneira mais tranquila e eficaz. Nossa missão é proporcionar produtos de alta qualidade para uma transição suave e saudável.</p>
+        </section>
+
+        <section id="contato" class="my-5">
+            <h2 class="section-title text-center">Entre em Contato</h2>
+            <p class="text-center">Tem dúvidas? Estamos aqui para ajudar. Entre em contato conosco através do formulário abaixo ou pelo nosso e-mail: <a href="mailto:gikabarbosa08@gmail.com">gikabarbosa08@gmail.com</a></p>
+            <div class="container">
+                <div class="col-md-8 mx-auto">
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control" placeholder="Digite seu nome">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="Digite seu e-mail">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg">Enviar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="my-5 text-center">
+            <h2 class="section-title">Nossos Horários de Atendimento</h2>
+            <p>Segunda a Sexta: 9h - 18h</p>
+            <p>Sábado: 10h - 14h</p>
+            <p>Domingo: Fechado</p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Podsgika - Cuidando da sua saúde e bem-estar.</p>
+        <p>&copy; 2025 Podsgika. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function toggleAcessibilidade() {
+            const options = document.getElementById("acessibilidade-options");
+            options.style.display = options.style.display === "block" ? "none" : "block";
+        }
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
